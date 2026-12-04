@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aqua;
+}
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 150px;
+  padding: 20px;
+}
+.nav-bar {
+  display: flex;
+
+  gap: 10px;
+}
+.nav-bar a {
+  text-decoration: none;
+  font-size: 20px;
+  color: aliceblue;
+}
+.burger {
+  display: none;
+  width: 44px;
+  height: 40px;
+  border: 1px solid gray;
+  background-color: transparent;
+  border-radius: 8px;
+  margin: 20px 0px;
+}
+.burger span,
+.burger span::after,
+.burger span::before {
+  width: 25px;
+  height: 2px;
+  background-color: aliceblue;
+  position: relative;
+  content: "";
+  margin: 0 auto;
+  display: block;
+  transition: transform 0.3s;
+}
+.burger span::after {
+  top: 6px;
+  position: absolute;
+  content: "";
+}
+.burger span::before {
+  top: -6px;
+  position: absolute;
+  content: "";
+}
+.burger.close span::after {
+  transform: translateY(-6px) rotate(-45deg);
+}
+.burger.close span::before {
+  transform: translateY(6px) rotate(45deg);
+}
+.burger.close span {
+  background: transparent;
+}
+.btn {
+  width: 100px;
+}
+@media screen and (max-width: 500px) {
+  .burger {
+    display: block;
+  }
+
+  .nav-bar.active {
+    visibility: visible;
+    max-height: 200px;
+  }
+  .nav-bar {
+    background-color: plum;
+    position: absolute;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    top: 90px;
+    left: 0;
+    padding: 10px;
+    visibility: hidden;
+
+    max-height: 0;
+    transition: max-height 0.4s;
+  }
+}
