@@ -5,14 +5,15 @@
 }
 
 body {
-  background-color: aqua;
+  background-color: #0b0b0b;
+  color: white;
 }
 .main-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 150px;
-  padding: 20px;
+  gap: 10px;
+  padding: 20px 5%;
 }
 .nav-bar {
   display: flex;
@@ -23,6 +24,63 @@ body {
   text-decoration: none;
   font-size: 20px;
   color: aliceblue;
+}
+
+.main-header > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-header > div img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.main-header h1 {
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-bar a:hover {
+  color: green;
+}
+
+.nav-bar img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.btn {
+  width: 500px;
+  padding: 12px 25px;
+  background-color: orangered;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: white;
 }
 .burger {
   display: none;
@@ -67,7 +125,308 @@ body {
 .btn {
   width: 100px;
 }
-@media screen and (max-width: 500px) {
+
+.premium {
+  min-height: 550px;
+  padding: 70px 8%;
+  background: linear-gradient(120deg, #101827, #080b12);
+  position: relative;
+  overflow: hidden;
+}
+
+.premium h3 {
+  color: white;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.premium h2 {
+  color: white;
+  font-size: 40px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.premium h2 span {
+  color: orangered;
+}
+
+.premium > p {
+  color: white;
+  max-width: 450px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.btn1 {
+  background-color: orangered;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+.btn2 {
+  background-color: transparent;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.btn1:hover {
+  background-color: transparent;
+  color: #c5a45d;
+}
+
+.btn2 {
+  background: transparent;
+  border: 1px solid #c5a45d;
+  color: #fff;
+}
+
+.btn2:hover {
+  background-color: #c5a45d;
+  color: #080b12;
+}
+
+.premium > div {
+  position: absolute;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40%;
+}
+
+.premium img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.our {
+  padding: 80px 8%;
+}
+
+.our > h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.our > p {
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.our > div:first-of-type {
+  text-align: right;
+  color: #c5a45d;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+.lore {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.head {
+  background-image: url(../asset/images/categories/headphones.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  width: 23%;
+  min-height: 230px;
+  padding: 25px;
+  margin: 1%;
+  border-radius: 12px;
+
+  border: 1px solid #30394a;
+}
+.head1 {
+  background-image: url(../asset/images/categories/earbuds.png);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  width: 23%;
+  min-height: 230px;
+  padding: 25px;
+  margin: 1%;
+  border-radius: 12px;
+
+  border: 1px solid #30394a;
+}
+.head2 {
+  background-image: url(../asset/images/categories/wireless-speakers.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 23%;
+  min-height: 230px;
+  padding: 25px;
+  margin: 1%;
+  border-radius: 12px;
+
+  border: 1px solid #30394a;
+}
+.head3 {
+  background-image: url(../asset/images/categories/accessories.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 23%;
+  min-height: 230px;
+  padding: 25px;
+  margin: 1%;
+  border-radius: 12px;
+
+  border: 1px solid #30394a;
+}
+
+.head:hover,
+.head1:hover,
+.head2:hover,
+.head3:hover {
+  transform: translateY(-8px);
+  border-color: #c5a45d;
+}
+
+.head h3,
+.head1 h3,
+.head2 h3,
+.head3 h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.head p,
+.head1 p,
+.head2 p,
+.head3 p {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.shop {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 80px 8%;
+  background-color: #101722;
+}
+
+.shop .img {
+  width: 45%;
+  background: #1b2635;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.shop .img img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.flag {
+  width: 55%;
+}
+
+.flag > p:first-child {
+  color: #c5a45d;
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.flag h3 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.flag h3 span {
+  color: #c5a45d;
+}
+
+.flag > p:nth-child(3) {
+  color: #aaa;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.icon {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.icons {
+  padding: 15px;
+  border: 1px solid #30394a;
+  border-radius: 10px;
+  background-color: #151f2c;
+}
+
+.icons img {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 12px;
+}
+
+.icons h4 {
+  color: #c5a45d;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.icons p {
+  color: #999;
+  font-size: 13px;
+}
+
+.premium {
+  padding: 60px 5%;
+}
+
+.premium > div {
+  right: 3%;
+  width: 38%;
+}
+
+.head,
+.head1,
+.head2,
+.head3 {
+  width: 47%;
+  margin: 1%;
+}
+
+.shop {
+  gap: 30px;
+  padding: 60px 5%;
+}
+
+@media screen and (max-width: 400px) {
   .burger {
     display: block;
   }
@@ -89,5 +448,65 @@ body {
 
     max-height: 0;
     transition: max-height 0.4s;
+  }
+  .premium {
+    padding: 50px 6%;
+    text-align: center;
+  }
+
+  .premium h2 {
+    font-size: 42px;
+  }
+
+  .premium > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .premium > div {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin-top: 35px;
+  }
+
+  .btn1,
+  .btn2 {
+    margin: 5px;
+    padding: 12px 15px;
+  }
+
+  .our {
+    padding: 50px 6%;
+  }
+
+  .our > h3 {
+    font-size: 26px;
+  }
+
+  .head,
+  .head1,
+  .head2,
+  .head3 {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .shop {
+    flex-direction: column;
+    padding: 50px 6%;
+  }
+
+  .shop .img,
+  .flag {
+    width: 100%;
+  }
+
+  .flag h3 {
+    font-size: 28px;
+  }
+
+  .icon {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
